@@ -1,0 +1,11 @@
+{
+  "display_name": "字体替换 (Font Replace)",
+  "loading_order": 100,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "晓晓",
+  "version": "1.0.0",
+  "homePage": ""
+}
